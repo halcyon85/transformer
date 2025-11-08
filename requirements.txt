@@ -1,0 +1,8 @@
+torch==2.1.0               # PyTorch框架
+nltk==3.8.1                # 计算BLEU分数
+matplotlib==3.8.2          # 绘制训练曲线
+numpy==1.26.3              # 数值计算
+pyyaml==6.0.1              # 加载yaml配置文件
+protobuf==6.33.0           # 进行协议缓冲区（Protocol Buffers）相关的解码操作
+sentencepiece
+tqdm

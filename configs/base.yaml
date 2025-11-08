@@ -1,0 +1,25 @@
+seed: 42                    # 随机种子
+device: "cuda"              # 计算设备（cpu/cuda）
+epochs: 50                  # 训练轮数
+batch_size: 32              # 批次大小
+max_seq_len: 128            # 最大序列长度
+data_dir: "./datasets"         # 数据集缓存目录
+spm_en: "./datasets/sp_en.model"  #英语SentencePiece模型文件路径
+spm_de: "./datasets/sp_de.model"  #德语SentencePiece模型文件路径
+max_examples:               # 最大训练样本数，用于快速测试
+checkpoint_dir: "./results" # 模型权重保存目录
+results_dir: "./results"    # 实验结果保存目录
+curve_path: "./results"  # 训练曲线保存路径
+
+# 模型超参数
+d_model: 128                # 嵌入/隐藏层维度
+n_layers: 2                 # 编码器/解码器层数
+n_heads: 4                  # 注意力头数
+d_ff: 512                   # FFN中间层维度（d_model的4倍）
+dropout: 0.1                # dropout概率
+
+# 优化器超参数
+lr: 0.0001                    # 初始学习率（🔶1-69参考值3e-4）
+weight_decay: 1e-4          # 权重衰减（防止过拟合）
+lr_factor: 0.5              # 学习率衰减因子（ReduceLROnPlateau）
+lr_patience: 3              # 学习率衰减耐心（连续3轮验证损失不下降则衰减）
